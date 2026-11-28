@@ -9,4 +9,4 @@ document.getElementById("demo").innerHTML = "Welcome to JavaScript";
 }
 </script>
 </body>
-</html>
+</html> 
